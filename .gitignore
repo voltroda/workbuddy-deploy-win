@@ -1,0 +1,11 @@
+# 运行时状态（每台机器不同，不要提交）
+状态/
+templates-backup*/
+codex-backup/
+hermes-backup/
+.deploy-state-*.json
+*.bak
+*.pojia.bak
+*.qoderbak
+
+# 人格库随完整版一起分发；授权状况见 人格/来源与授权清单.md
